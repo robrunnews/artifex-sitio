@@ -1,0 +1,13 @@
+/* Páginas públicas de Artifex (ATX-18): las pide Google para publicar la app OAuth y para la auditoría de YouTube. */
+:root { color-scheme: light dark; --texto: #1d1d1f; --suave: #5f6368; --fondo: #fff; --linea: #e3e3e3; --acento: #c4302b; }
+@media (prefers-color-scheme: dark) { :root { --texto: #ececec; --suave: #a0a0a0; --fondo: #161616; --linea: #2c2c2c; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--texto); background: var(--fondo); }
+main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+p, li { margin: .5rem 0; }
+.sub { color: var(--suave); margin-bottom: 2rem; }
+a { color: var(--acento); }
+nav { border-top: 1px solid var(--linea); margin-top: 3rem; padding-top: 1rem; color: var(--suave); font-size: .95rem; }
+nav a { margin-right: 1rem; }
